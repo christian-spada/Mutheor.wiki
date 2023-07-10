@@ -1,0 +1,26 @@
+# MVP Feature List
+
+### 1. New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging in (like adding instruments and updating goals).
+* Logged in users are directed to their profile page which displays all of their information.
+* Logged out users are directed to the home page
+
+### 2. Instruments
+* Logged in users can get all of their instruments
+* Logged in users can add instruments to their collection
+* Logged in users can edit their instruments
+* Logged in users can delete their instruments
+
+### 3. Practice Sessions
+* Logged in users can get all of their practice sessions
+* Logged in users can add new practice sessions
+
+### 4. Goals
+* Logged in users can get all of their goals
+* Logged in users can get a specific goal
+* Logged in users can create new goals
+* Logged in users can edit their goals
+* Logged in users can delete their goals
+
