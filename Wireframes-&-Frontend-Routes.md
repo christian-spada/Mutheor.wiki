@@ -13,36 +13,46 @@
 
 ![login-page](https://github.com/christian-spada/Mutheor/assets/63130100/5d6f054d-291e-477a-92b9-2c8ce14900ea)
 
-### User Dashboard
 
+### User Dashboard (Instruments Display)
 
-
-### User Dashboard (Open Sidebar)
-
-### User Dashboard (Create goal modal)
-
-![user-dashboard-add-goals-modal](https://github.com/christian-spada/Mutheor/assets/63130100/70df852c-d017-4fe9-a725-719a3af9d806)
-
-### User Dashboard (Edit goal modal)
-
-![user-dashboard-edit-goals-modal](https://github.com/christian-spada/Mutheor/assets/63130100/5fe2da6c-eee0-4a95-a895-e02ae90d60e7)
-
-### User Dashboard (Delete goal modal)
-
-![user-dashboard-delete-goal-modal](https://github.com/christian-spada/Mutheor/assets/63130100/3f44ad12-97be-47ff-8b26-fc6e61c1afb1)
+![user-dashboard-instruments-display](https://github.com/christian-spada/Mutheor/assets/63130100/a2fd2497-74b5-4988-813b-fbeace09ec96)
 
 ### User Dashboard (Add Instrument modal)
 
-![user-dashboard-add-instrument-modal](https://github.com/christian-spada/Mutheor/assets/63130100/e33b1e8e-400e-4599-ae39-1b2c5b698f78)
+![user-dashboard-add-instruments-modal](https://github.com/christian-spada/Mutheor/assets/63130100/5310013d-19c4-45d9-8c33-db2a640b36bd)
 
 ### User Dashboard (Edit Instrument modal)
 
-![user-dashboard-edit-instrument-modal](https://github.com/christian-spada/Mutheor/assets/63130100/08f614f0-4ad7-45f1-80d7-cebb1127e2a9)
-
+![user-dashboard-edit-instruments-modal](https://github.com/christian-spada/Mutheor/assets/63130100/6d98d4ef-5126-41a4-a671-efe5e9780937)
 
 ### User Dashboard (Delete Instrument modal)
 
-![user-dashboard-delete-instrument-modal](https://github.com/christian-spada/Mutheor/assets/63130100/1388ffdc-46cb-411b-afd4-7cbcc76f7aa0)
+![user-dashboard-delete-instruments-modal](https://github.com/christian-spada/Mutheor/assets/63130100/17c7886e-d6ef-470f-8e0e-d6e1a1a440c6)
+
+### User Dashboard (Goals Display)
+
+![user-dashboard-goals-display](https://github.com/christian-spada/Mutheor/assets/63130100/0d98c765-cd56-4ec2-8c6b-cac05647c66e)
+
+### User Dashboard (Create goal modal)
+
+![user-dashboard-add-goals-modal](https://github.com/christian-spada/Mutheor/assets/63130100/1740c738-9d57-4ac0-8767-0a61289f7635)
+
+### User Dashboard (Edit goal modal)
+
+![user-dashboard-edit-goals-modal](https://github.com/christian-spada/Mutheor/assets/63130100/13e0c754-0448-4bd5-9b6e-85943fa225a8)
+
+### User Dashboard (Delete goal modal)
+
+![user-dashboard-delete-goals-modal](https://github.com/christian-spada/Mutheor/assets/63130100/cd16d194-94c7-4bd5-bcdc-78678e1cb888)
+
+### User Dashboard (Practice Sessions Display)
+
+![user-dashboard-sessions-display](https://github.com/christian-spada/Mutheor/assets/63130100/1823f97f-f692-480a-983f-53dde24b6db9)
+
+### User Dashboard (Open Sidebar)
+
+![user-dashboard-open-sidebar](https://github.com/christian-spada/Mutheor/assets/63130100/55d96616-9efd-4bd2-8377-358af705e10a)
 
 ## Frontend Routes
 
