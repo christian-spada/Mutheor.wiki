@@ -13,14 +13,20 @@
 * Logged in users can edit their instruments
 * Logged in users can delete their instruments
 
-### 3. Practice Sessions
-* Logged in users can get all of their practice sessions
-* Logged in users can add new practice sessions
-
-### 4. Goals
+### 3. Goals
 * Logged in users can get all of their goals
 * Logged in users can get a specific goal
 * Logged in users can create new goals
 * Logged in users can edit their goals
 * Logged in users can delete their goals
+
+### 4. Practice Sessions
+* Logged in users can get all of their practice sessions
+* Logged in users can add new practice sessions
+
+### 5. Repertoire
+* Logged in users can get all of the songs in their repertoire
+* Logged in users can add new songs to their repertoire
+
+
 
