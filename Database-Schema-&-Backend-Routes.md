@@ -30,22 +30,61 @@ Sessions
 
 Instruments
 
-- POST /api/users/:userId/instruments - create new user instrument
-- GET /api/users/:userId/instruments - all user instruments
-- GET /api/users/:userId/instruments/:instrumentId - single user instrument
-- PUT /api/users/:userId/instruments/:instrumentId - update instrument
-- DELETE /api/users/:userId/instruments/:instrumentId - delete instrument
+`POST /api/users/:userId/instruments`
+  - create new user instrument
 
-Sessions
+`GET /api/users/:userId/instruments`
+  - all user instruments
 
-- POST /api/users/:userId/sessions - create new user session
-- GET /api/users/:userId/sessions - get all user sessions
-- GET /api/users/:userId/sessions/:sessionId - get single session
+`GET /api/users/:userId/instruments/:instrumentId`
+  - single user instrument
+
+`PUT /api/users/:userId/instruments/:instrumentId`
+  - update instrument
+
+`DELETE /api/users/:userId/instruments/:instrumentId`
+  - delete instrument
+
+Practice Sessions
+
+`POST /api/users/:userId/sessions`
+  - create new user session
+
+`GET /api/users/:userId/sessions`
+  - get all user sessions
+
+`GET /api/users/:userId/sessions/:sessionId`
+  - get single session
 
 Goals
 
-- POST /api/users/:userId/goals - create user goal
-- GET /api/users/:userId/goals - get all user goals
-- GET /api/users/:userId/goals/:goalId - get single goal
-- PUT /api/users/:userId/goals/:goalId - edit user goal
-- DELETE /api/users/:userId/goals/:goalId - delete goal
+`POST /api/users/:userId/goals`
+  - create user goal
+
+`GET /api/users/:userId/goals`
+  - get all user goals
+
+`GET /api/users/:userId/goals/:goalId`
+  - get single goal
+
+`PUT /api/users/:userId/goals/:goalId`
+  - edit user goal
+
+`DELETE /api/users/:userId/goals/:goalId`
+  - delete goal
+
+Repertoire
+
+`GET /api/users/:userId/repertoire`
+  * get all songs in user's repertoire
+
+`POST /api/users/:userId/repertoire`
+  * Create a new song for user's repertoire
+
+Achievements
+
+`GET /api/users/:userId/achievements`
+  * get all of user's achievements
+
+`POST /api/users/:userId/achievements`
+  * Create a new user achievement
