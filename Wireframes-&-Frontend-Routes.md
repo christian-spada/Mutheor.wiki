@@ -37,7 +37,7 @@
 
 ### User Dashboard (Edit Instrument modal)
 
-![user-dashboard-edit-instrument-modal](https://github.com/christian-spada/Mutheor/assets/63130100/d536b320-e687-4468-bf4a-a66df3e3801f)
+![user-dashboard-edit-instrument-modal](https://github.com/christian-spada/Mutheor/assets/63130100/08f614f0-4ad7-45f1-80d7-cebb1127e2a9)
 
 
 ### User Dashboard (Delete Instrument modal)
