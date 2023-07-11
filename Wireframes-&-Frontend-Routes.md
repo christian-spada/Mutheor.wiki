@@ -19,6 +19,7 @@
 
 ### User Dashboard (Open Sidebar)
 
-![user-dashboard-open-sidebar](https://github.com/christian-spada/Mutheor/assets/63130100/a80f8b68-492f-4c33-b81a-2593311f125c)
+![user-dashboard-open-sidebar](https://github.com/christian-spada/Mutheor/assets/63130100/7be2308e-6d4b-42ec-af3e-98c9719372ca)
+
 
 
