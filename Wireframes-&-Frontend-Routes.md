@@ -22,4 +22,14 @@
 ![user-dashboard-open-sidebar](https://github.com/christian-spada/Mutheor/assets/63130100/7be2308e-6d4b-42ec-af3e-98c9719372ca)
 
 
+## Frontend Routes
+
+Landing Page - `/`
+
+Signup Page - `/signup`
+
+Login Page - `/login`
+
+User Dashboard - `/users/:id/dashboard`
+
 
