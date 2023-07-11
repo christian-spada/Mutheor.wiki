@@ -28,5 +28,11 @@
 * Logged in users can get all of the songs in their repertoire
 * Logged in users can add new songs to their repertoire
 
+## Bonus Features
 
+### 1. AWS Implementation
+- Logged in users can upload image files of approved file extensions
+
+### 2. Theme switcher
+- User can enable dark or light mode
 
