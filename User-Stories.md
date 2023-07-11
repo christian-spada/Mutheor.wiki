@@ -33,13 +33,27 @@
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user, I want to log out via an easy to find log out button in the sidebar.
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
 
 ### Instruments
-* As a logged in user, I want to create an instrument via a button on the user dashboard
-* As a logged in user, I want to view a instrument details page for a specific instrument
-* As a logged in user, I want to delete an instrument from the details page
-  * When the instrument is delete, redirect the user dashboard
+
+* As a logged in user, I want to see all my instruments on the user dashboard
+* As a logged in user, I want to create an instrument via a green plus button on the user dashboard
+  * This will open a modal form for creating an instrument
+* As a logged in user, I want to delete an instrument via a red x button on the user dashboard instrument card
+  * This will open a modal confirmation for deleting an instrument
+* As a logged in user, I want to edit an instrument via the edit icon button on the user dashboard instrument card
+  * This will open a modal form for editing an instrument
+
+### Goals
+
+* As a logged in user, I want to see all my goals on the user dashboard
+* As a logged in user, I want to create an goal via a green plus button on the user dashboard
+  * This will open a modal form for creating an goal
+* As a logged in user, I want to delete an goal via a red x button on the user dashboard goal card
+  * This will open a modal confirmation for deleting an goal
+* As a logged in user, I want to edit an goal via the edit icon button on the user dashboard goal card
+  * This will open a modal form for editing an goal
